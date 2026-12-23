@@ -59,3 +59,6 @@ Do not add Apple IPSW files, kernelcaches, disk images, trust caches, Data seeds
 ## License
 
 BSD-2-Clause-Patent. See [LICENSE](LICENSE).
+
+
+<!-- Fork CI registration touch -->
